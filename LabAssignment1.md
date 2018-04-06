@@ -1,6 +1,6 @@
 ### Deep Learning Lab1 Report
 ### Source Code Link:
-<a href="https://github.com/vmanvitha3/DeepLearningProgrammingLabAssignments/blob/master/Lab1/Source/LogisticRegression.py">Click Here></a>
+<a href="https://github.com/vmanvitha3/DeepLearningProgrammingLabAssignments/blob/master/Lab1/Source/LogisticRegression.py">Click Here</a>
 ***
 
 
