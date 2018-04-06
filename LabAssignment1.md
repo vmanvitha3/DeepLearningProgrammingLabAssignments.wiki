@@ -35,7 +35,8 @@ Objective is to predict the flower species using the features present in iris da
 
 * Split our dataset into training and testing data
 
-	X_train, X_test, y_train, y_test = train_test_split(X_features, y_labels, test_size=0.2, random_state=3)
+	
+        X_train, X_test, y_train, y_test = train_test_split(X_features, y_labels, test_size=0.2, random_state=3)
 
 * Set hyperparameters for the model
 
