@@ -51,6 +51,7 @@ Objective is to predict the flower species using the features present in iris da
 	y_prediction = tf.nn.softmax(tf.add(tf.matmul(X_features, W), b))
 
 * Then we calculate loss using softmax cross entropy with logits
+
 	loss = tf.nn.softmax_cross_entropy_with_logits(labels=y_labels, logits=y_prediction)
 
 * To minimize loss, we use gradient descent optimizer
