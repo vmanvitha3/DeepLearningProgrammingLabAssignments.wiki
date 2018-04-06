@@ -1,8 +1,8 @@
-### Deep Learning Lab1 Report
-### Submitted by
-### Manvitha Vaduguru
-### Class ID: 51
-### Source Code Link:
+****Deep Learning Lab1 Report
+****Submitted by
+****Manvitha Vaduguru
+****Class ID: 51
+****Source Code Link:
 <a href="https://github.com/vmanvitha3/DeepLearningProgrammingLabAssignments/blob/master/Lab1/Source/LogisticRegression.py">Click Here></a>
 ***
 
@@ -19,10 +19,13 @@ Objective is to predict the flower species using the features present in iris da
 
 * Load the iris dataset from csv file
 * Apply data pre-processing on data
+
         * Remove column from dataset which contain Id
+
 	        iris = iris.drop('Id', axis=1)
 
 	* Replace flower species names to numerical values 
+
                 iris['Species'] = iris['Species'].replace(['Iris-setosa', 'Iris-versicolor','Iris-virginica'], [0, 1, 2])
 
 * Convert categorical data (features and labels) into numerical values using One-Hot Encoding
