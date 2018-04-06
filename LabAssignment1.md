@@ -1,8 +1,5 @@
-****Deep Learning Lab1 Report
-****Submitted by
-****Manvitha Vaduguru
-****Class ID: 51
-****Source Code Link:
+### Deep Learning Lab1 Report
+### Source Code Link:
 <a href="https://github.com/vmanvitha3/DeepLearningProgrammingLabAssignments/blob/master/Lab1/Source/LogisticRegression.py">Click Here></a>
 ***
 
@@ -29,35 +26,51 @@ Objective is to predict the flower species using the features present in iris da
                 iris['Species'] = iris['Species'].replace(['Iris-setosa', 'Iris-versicolor','Iris-virginica'], [0, 1, 2])
 
 * Convert categorical data (features and labels) into numerical values using One-Hot Encoding
+
         oneHot = OneHotEncoder()
         oneHot.fit(X_features)
         X_features = oneHot.transform(X_features).toarray()
         oneHot.fit(y_labels)
         y_labels = oneHot.transform(y_labels).toarray()
+
 * Split our dataset into training and testing data
+
 	X_train, X_test, y_train, y_test = train_test_split(X_features, y_labels, test_size=0.2, random_state=3)
+
 * Set hyperparameters for the model
+
         learning_rate = 0.0001
         num_epochs = 1000
+
 * Add placeholders for features and labels
+
 * Initialize weight and bias values
+
 * We use softmax regression to predict outputs since we have more than two classes.
+
 	y_prediction = tf.nn.softmax(tf.add(tf.matmul(X_features, W), b))
 
 * Then we calculate loss using softmax cross entropy with logits
 	loss = tf.nn.softmax_cross_entropy_with_logits(labels=y_labels, logits=y_prediction)
 
 * To minimize loss, we use gradient descent optimizer
+
 	optimizer = tf.train.GradientDescentOptimizer(learning_rate=learning_rate).minimize(loss)
 
 * We train the model by initializing session and 
+
         * Initialize all variables
+
 	* Write summary to generate graph
+
               writer = tf.summary.FileWriter('./graphs/logistic_reg', sess.graph)
 
 * We calculate loss for each iteration/epoch by running optimizer and adjust weight and the bias to reduce the loss.
+
 * We use test data to test the predicted model. The actual values are compared with the predicted values and accuracy is calculated finally.
+
 * Change hyper parameters and repeat the above process and check for accuracy
+
         learning_rate = 0.001
         num_epochs = 1000
 
@@ -66,7 +79,7 @@ Objective is to predict the flower species using the features present in iris da
 
 Using Tensorboard, we build the below graph
 
- <img src="">
+ <img src="https://github.com/vmanvitha3/DeepLearningProgrammingLabAssignments/blob/master/Lab1/Documentation/Graph1.png">
 
 ### V.	Datasets
 
