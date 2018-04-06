@@ -90,38 +90,19 @@ Using Tensorboard, we build the below graph
 * By measuring petals and sepals, the flower is classified into one of the three species. 
 * The three species are Iris setosa, Iris versicolor and Iris virginica.
 
-### VI.	Parameters
 
-* In dataset it has features and labels
-        •Features contains
-             * SepalLengthCm
-             * SepalWidthCm
-             * PetalLengthCm
-             * PetalWidthCm
-        •Labels contains
-	     * Iris setosa
-	     * Iris versicolor 
-	     * Iris virginica
-* 	We use hyper-parameters to build model
-	* learning_rate = 0.0001
-	* num_epochs = 1200
+### VI.	Evaluation & Discussion
 
-### VII.	Evaluation & Discussion
 
-learning_rate	num_epochs	random_state	Accuracy
-  0.0001	   1000	             3	          0.96
-   0.001	   1000	             3	          0.96
-  0.0001	   1200	             0	          0.93
-  0.0001	    10	             0	          0.9
-   0.001	   120	             0	         0.933
-   0.001	    10	             0	          0.9
+<img src="https://github.com/vmanvitha3/DeepLearningProgrammingLabAssignments/blob/master/Lab1/Documentation/AccuracyTable.PNG">
+
 
 When we used learning rate 0.001 and 10 epochs the accuracy was 90% whereas for 120epochs it’s 93.3%. There is 3.3% decrease in loss over 110 epochs from 10epochs.
 For 0.0001 learning rate, it gives 90% accuracy (which is same as for 0.001 learning rate), whereas there is no change in accuracy till 1200 epochs whose accuracy is 93.3%.
 The above results are for random state 0 during training and test data split.
 When we use random_state as 3 for learning curve 0.0001 and 1000epochs it gives accuracy of 96.6%. It also gives same accuracy for 0.001 learning rate.
 
-### VIII.	Conclusion
+### VII.	Conclusion
 
 Learning rate determines how quickly or slowly we get our final optimal weights. If we use large values as learning rate there is change that we might skip the optimal weights. If we use smaller value then we need to iterate a lot before we get optimal solution. Therefore, it is required to choose the learning rate correctly.
 When random_state 3 is used there is no much difference in accuracy when we change hyperparameters.
